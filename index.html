@@ -332,7 +332,7 @@
     }
     var infos = el("div", "infos");
     var n = db.maintenance ? daysAgo(db.maintenance) : null;
-    infos.appendChild(infoCard("Letzte Wartung", db.maintenance ? fmtDay(db.maintenance) : "nicht erfasst",
+    infos.appendChild(infoCard("Letzte Reinigung", db.maintenance ? fmtDay(db.maintenance) : "nicht erfasst",
       n === null ? "" : (n === 0 ? "heute" : n === 1 ? "gestern" : n > 1 ? "vor " + n + " Tagen" : ""), maintDlg));
     infos.appendChild(infoCard("Preis pro Tasse", eur(db.price), "", function () {
       amountDlg("Preis pro Tasse", "Aktuell " + eur(db.price), (db.price / 100).toFixed(2).replace(".", ","), function (v) {
